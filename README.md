@@ -75,7 +75,7 @@ One `KEY=VALUE` per line. Lines starting with `#` are ignored. Keys that are not
 | Output tag | `SAVESUFFIX` (empty) |
 | LDPC code / dataset | `INDEX_N` (32), `INDEX_K` (17), `N_PUNCTURING` (1249), `RANK` (10107), `N_SHORTENING` (479), `NUM_OLIGO` (72000), `MAX_ITER` (100) |
 | HMM | `HMM_TRANS_PROB` (0.03), `HMM_GAP_OPEN` (-3.0), `HMM_GAP_EXTEND` (-0.5), `ALIGN_MAX_LEN` (15) |
-| Decoding-aided dephasing correction | `PHASE1_WINDOW` (10), `PHASE1_THRESHOLD` (5.0), `PHASE2_WINDOW` (5), `PHASE2_RATIO1` (0.75), `PHASE2_RATIO2` (0.8), `EARLY_MARGIN` (9.5), `EXTENT_NUM` (1), `DECISION_CYCLE` (6) |
+| Decoding-aided dephasing correction | `PHASE1_WINDOW` (6), `PHASE1_THRESHOLD` (5.0), `PHASE2_WINDOW` (6), `PHASE2_RATIO1` (0.75), `PHASE2_RATIO2` (0.8), `EARLY_MARGIN` (10), `EXTENT_NUM` (1), `DECISION_CYCLE` (6) |
 | Clustering | `SMALL_CLUSTER_SIZE` (5), `EDIT_DIST_THRESHOLD` (1), `EDIT_PERIOD` (20) |
 | Pruning | `TARGET_CLUSTER_SIZE` (5), `PRUNING_PERIOD` (20) |
 | Chastity filtering | `CHASTITY_PURE_BASES` (16) |
