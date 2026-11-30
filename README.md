@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/github/1477222637.svg)](https://doi.org/10.5281/zenodo.24676798)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24676798.svg)](https://doi.org/10.5281/zenodo.24676798)
 
 # DeCoBase
 "DeCoBase: Real-Time Data Readout in DNA Storage System via Decoding-Coupled Basecalling" was submitted to *Bioinformatics* (August 2026).
