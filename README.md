@@ -56,7 +56,6 @@ g++ -std=c++17 -O2 -pthread -o decobase *.cpp -lm
 | `-nc=<int>` | Number of R1 sequencing cycles to process | 151 |
 | `-rsn=<int>` | Number of reads to sample over all tiles | 430000 |
 | `-seed=<int>` | Random seed used for read sampling | 1004 |
-| `-set=KEY=VALUE` | Override one `params.cfg` entry (repeatable) | |
 | `-h`, `--help` | Print usage and all parameter keys | |
 
 The run stops with an error message if a required option or a required path in `params.cfg` is missing.
