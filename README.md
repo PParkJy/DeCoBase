@@ -8,7 +8,7 @@
 
 ## Dataset
 
-The CIF dataset is available at the DeCoBase Dataset v1.0 release.   
+The CIF dataset is available at Zenodo.   
 It contains cycle-wise intensity data corresponding to the R1 read (151 cycles) from an Illumina MiSeq v3 paired-end sequencing run.
 
 Download the dataset and place it under an `L001` directory, so that the cycle folders sit directly beneath it:
